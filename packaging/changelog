@@ -1,3 +1,9 @@
+katemark (0.5.1) unstable; urgency=medium
+
+  * Set inline code to 90% of the text size outside GitHub only mode.
+
+ -- Olivier Booklage <olivier.booklage@ac-bordeaux.fr>  Sun, 29 Nov 2026 14:12:53 +0000
+
 katemark (0.5.0) unstable; urgency=medium
 
   * Show the diagram of a Mermaid file (.mmd, .mermaid).
