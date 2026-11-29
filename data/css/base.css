@@ -101,6 +101,12 @@ html[data-pv-scheme="dark"] .markdown-body .alert-danger {
   --alert-border: rgba(169, 68, 66, 0.6);
 }
 
+/* Inline code at GitHub's 85% looks too small next to the text; "GitHub only" keeps it.
+   :where() adds no specificity, so the pre and heading code rules still win. */
+:where(body:not(.github-only)) .markdown-body code {
+  font-size: 90%;
+}
+
 .markdown-body ul.toc {
   list-style: none;
   padding-left: 0;
