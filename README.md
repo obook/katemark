@@ -2,7 +2,7 @@
 
 # Katemark
 
-**A Markdown preview for Kate that sits beside your text and looks like GitHub, offline.**
+**A live Markdown preview for Kate, beside the editor: GitHub, CodiMD, Obsidian and MkDocs syntax, math and Mermaid diagrams, offline.**
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 &nbsp;![KDE Frameworks 6](https://img.shields.io/badge/KDE%20Frameworks-6-1d99f3?logo=kde&logoColor=white)
